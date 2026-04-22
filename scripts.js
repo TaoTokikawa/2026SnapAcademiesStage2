@@ -45,15 +45,15 @@ class Photo{
 
 //Array holds all photo objects
 const photos = [
-  new Photo("Spiderman!!!!", "Tao and Friends", "Los Angeles", "images/chris_spiderman.JPG", 79),
-  new Photo("Matrix", "Tao and Friends", "San Francisco", "images/sabrina.JPG", 94),
-  new Photo("Sunny", "Tao and Friends", "Los Angeles", "images/sunny.JPG", 87),
-  new Photo("Le Tower", "Europe", "Paris", "images/effiel_tower.JPG", 73),
-  new Photo("Sunrise Silhouette", "Europe", "Paris", "images/silhouette.JPG", 86),
-  new Photo("Arch", "Europe", "Paris", "images/arch.JPG", 85),
-  new Photo("LA", "Faceless", "Los Angeles", "images/la-hat.JPG", 45),
-  new Photo("Dad?", "Faceless", "Los Angeles", "images/dad.JPG", 78),
-  new Photo("No Hat", "Faceless", "Los Angeles", "images/towel-only.JPG", 56)
+  new Photo("Spiderman!!!!", "Tao and Friends", "Los Angeles", "images/chris_spiderman.jpg", 79),
+  new Photo("Matrix", "Tao and Friends", "San Francisco", "images/sabrina.jpg", 94),
+  new Photo("Sunny", "Tao and Friends", "Los Angeles", "images/sunny.jpg", 87),
+  new Photo("Le Tower", "Europe", "Paris", "images/effiel_tower.jpg", 73),
+  new Photo("Sunrise Silhouette", "Europe", "Paris", "images/silhouette.jpg", 86),
+  new Photo("Arch", "Europe", "Paris", "images/arch.jpg", 85),
+  new Photo("LA", "Faceless", "Los Angeles", "images/la-hat.jpg", 45),
+  new Photo("Dad?", "Faceless", "Los Angeles", "images/dad.jpg", 78),
+  new Photo("No Hat", "Faceless", "Los Angeles", "images/towel-only.jpg", 56)
 ];
 
 //setting variables up for later use
